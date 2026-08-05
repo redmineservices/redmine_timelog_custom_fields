@@ -1,0 +1,29 @@
+<% custom_fields = TimeEntryCustomField.sorted %>
+<% selected_ids = TimelogCustomFieldsProject.configured_custom_field_ids(@project) %>
+
+<%= form_tag(project_timelog_custom_fields_path(@project), method: :patch) do %>
+  <fieldset class="box tabular" id="project_timelog_custom_fields">
+    <legend><%= l(:label_timelog_custom_field_plural) %></legend>
+    <p><%= l(:text_timelog_custom_fields_help) %></p>
+
+    <% if custom_fields.any? %>
+      <% custom_fields.each do |custom_field| %>
+        <label class="floating">
+          <%= check_box_tag 'project[timelog_custom_field_ids][]',
+                            custom_field.id,
+                            custom_field.is_for_all? || selected_ids.include?(custom_field.id),
+                            disabled: custom_field.is_for_all?,
+                            id: nil %>
+          <%= custom_field.name %>
+          <% if custom_field.is_for_all? %>
+            <em>(<%= l(:label_timelog_custom_field_global) %>)</em>
+          <% end %>
+        </label>
+      <% end %>
+    <% else %>
+      <p class="nodata"><%= l(:label_no_data) %></p>
+    <% end %>
+  </fieldset>
+
+  <%= submit_tag l(:button_save) %>
+<% end %>

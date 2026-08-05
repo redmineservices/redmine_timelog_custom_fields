@@ -1,0 +1,6 @@
+en:
+  label_timelog_custom_field_plural: Time entry custom fields
+  label_timelog_custom_field_global: available in all projects
+  permission_manage_timelog_custom_fields: Manage time entry custom fields
+  text_timelog_custom_fields_help: Select the additional time entry custom fields available in this project. Global fields are always available.
+  field_timelog_user_id: User with logged time

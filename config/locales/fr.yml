@@ -1,0 +1,6 @@
+fr:
+  label_timelog_custom_field_plural: Champs personnalisés de temps passé
+  label_timelog_custom_field_global: disponible dans tous les projets
+  permission_manage_timelog_custom_fields: Gérer les champs personnalisés de temps passé
+  text_timelog_custom_fields_help: Sélectionnez les champs personnalisés supplémentaires disponibles pour la saisie du temps dans ce projet. Les champs globaux sont toujours disponibles.
+  field_timelog_user_id: Utilisateur ayant enregistré du temps

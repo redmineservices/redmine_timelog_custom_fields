@@ -1,0 +1,6 @@
+es:
+  label_timelog_custom_field_plural: Campos personalizados de tiempo dedicado
+  label_timelog_custom_field_global: disponible en todos los proyectos
+  permission_manage_timelog_custom_fields: Gestionar campos personalizados de tiempo dedicado
+  text_timelog_custom_fields_help: Selecciona los campos personalizados adicionales disponibles al registrar tiempo en este proyecto. Los campos globales siempre están disponibles.
+  field_timelog_user_id: Usuario con tiempo registrado
